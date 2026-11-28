@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+type: software
+title: "Використання онлайн-інструментів на базі Python (Online Python tools for teaching electronics and programming)"
+abstract: "A hands-on workshop in four Jupyter notebooks, in Ukrainian, prepared for the professional development programme \"Remote laboratories and distance learning tools in education\". Topics: Jupyter and symbolic mathematics (SymPy, code generation for microcontrollers), circuit simulation (SchemDraw, PySpice + ngspice, Monte Carlo analysis), signal processing (FFT, digital filter design and export for CMSIS-DSP, UART decoding), parametric 3D design of an enclosure in build123d, interactive 3D plots (Plotly) and measurement data analysis (pandas). Runs in Google Colab, Binder or a local Jupyter."
+authors:
+  - family-names: Pakhaliuk
+    given-names: Bohdan
+    orcid: "https://orcid.org/0000-0002-2303-5084"
+    affiliation: "Chernihiv Polytechnic National University"
+version: v2.0.0
+date-released: "2026-11-28"
+license: CC-BY-4.0
+repository-code: "https://github.com/vim4all/Jupyter_workshop"
+keywords:
+  - "Jupyter"
+  - "Google Colab"
+  - "SymPy"
+  - "PySpice"
+  - "signal processing"
+  - "build123d"
+  - "Plotly"
+  - "electronics education"
+  - "Ukrainian"

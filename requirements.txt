@@ -1,12 +1,15 @@
 #
-# pip installed req
+# Python dependencies (versions pinned to the environment the notebooks are tested with)
 #
 
-matplotlib
-numpy
-pandas
-python-dateutil
-scipy
-pyspice
-sympy
-engineering_notation
+matplotlib==3.10.8
+numpy==2.4.4
+pandas==3.0.2
+python-dateutil==2.9.0.post0
+scipy==1.17.1
+sympy==1.12
+PySpice==1.5
+schemdraw==0.23
+ipywidgets==8.1.1
+build123d==0.13.0
+plotly==7.2.0
