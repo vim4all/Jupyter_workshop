@@ -22,7 +22,7 @@
 > [!NOTE]
 > **🇬🇧 In English: Online Python tools for teaching electronics and programming.** A hands-on workshop in 4 Jupyter notebooks, in Ukrainian, first given in 2024 within the professional development programme "Remote laboratories and distance learning tools in education" at Chernihiv Polytechnic National University (Bohdan Pakhaliuk, PhD).
 >
-> **Inside:** Jupyter basics and symbolic mathematics with SymPy (including C code generation for a microcontroller), circuit simulation with SchemDraw and PySpice + ngspice (active filters, harmonic distortion, Monte Carlo tolerance analysis), signal processing (FFT, windows, a digital filter exported for CMSIS-DSP, a UART decoder), parametric 3D design of a PCB enclosure in build123d with an interactive viewer and STL/STEP export, 3D antenna patterns in Plotly and measurement analysis with pandas.
+> **Inside:** Jupyter basics and symbolic mathematics with SymPy (including C code generation for a microcontroller), circuit simulation with SchemDraw and PySpice + ngspice (active filters, harmonic distortion, Monte Carlo tolerance analysis), signal processing (FFT, windows, a digital filter exported for CMSIS-DSP, a UART decoder), parametric 3D design of a PCB enclosure in build123d with an interactive viewer and STL/STEP export, a finite-element (scikit-fem) field solution of a microstrip line with its characteristic impedance, 3D antenna patterns in Plotly and measurement analysis with pandas.
 >
 > Open any notebook in your browser with the **Colab** or **Binder** badge above: nothing to install. The notebooks are free to reuse under [CC BY 4.0](LICENSE).
 
@@ -40,6 +40,7 @@
 - 🔬 **Інтерактивні приклади:** змінюйте параметри повзунками й одразу бачте результат
 - ⚙️ **Моделювання схем** у [PySpice](https://pyspice.fabrice-salvaire.fr/) + [ngspice](https://ngspice.sourceforge.io/), схеми побудовано кодом у [SchemDraw](https://schemdraw.readthedocs.io/) за ДСТУ
 - 🔊 **Цифрова обробка сигналів:** спектр, вікна, фільтри — і коефіцієнти, готові для програми мікроконтролера
+- 🧲 **Метод скінченних елементів** у [scikit-fem](https://scikit-fem.readthedocs.io/): поле й хвильовий опір мікросмужкової лінії на друкованій платі, підбір ширини доріжки для 50 Ом
 - 🧊 **3D-проєктування** корпусу для плати в [build123d](https://build123d.readthedocs.io/) з інтерактивним переглядом і експортом для 3D-друку
 - 📊 **Обробка вимірювань** у [pandas](https://pandas.pydata.org/) з апроксимацією фізичної моделі
 - ☁️ **Працює в браузері:** [Google Colab](https://colab.research.google.com/github/vim4all/Jupyter_workshop) встановлює все потрібне першою коміркою кожного зошита
@@ -51,7 +52,7 @@
 | 1 | [Jupyter, Python і символьна математика](Тема_01_Jupyter_та_символьна_математика.ipynb) | середовища запуску, Markdown і LaTeX, `%timeit`, віджети, SymPy: рівняння, `dsolve`, ряд Фур'є, генерація C-коду | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Jupyter_workshop/blob/main/Тема_01_Jupyter_та_символьна_математика.ipynb) |
 | 2 | [Моделювання електронних схем: SchemDraw і PySpice](Тема_02_Моделювання_електронних_схем.ipynb) | схеми кодом, перехідний процес RLC-кола, активні ФНЧ і ФВЧ на ОП, спектр і $K_г$, аналіз Монте-Карло | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Jupyter_workshop/blob/main/Тема_02_Моделювання_електронних_схем.ipynb) |
 | 3 | [Сигнали та цифрова обробка](Тема_03_Сигнали_та_цифрова_обробка.ipynb) | звук у зошиті, FFT і вікна, мікрофон або WAV-файл, фільтр Баттерворта → CMSIS-DSP, часова діаграма і декодер UART | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Jupyter_workshop/blob/main/Тема_03_Сигнали_та_цифрова_обробка.ipynb) |
-| 4 | [3D-проєктування, візуалізація та аналіз даних](Тема_04_3D_проєктування_та_візуалізація.ipynb) | параметричний корпус у build123d, STL/STEP, 3D-діаграма спрямованості антени, pandas + `curve_fit`, огляд інших інструментів | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Jupyter_workshop/blob/main/Тема_04_3D_проєктування_та_візуалізація.ipynb) |
+| 4 | [3D-проєктування, моделювання полів і аналіз даних](Тема_04_3D_проєктування_та_візуалізація.ipynb) | параметричний корпус у build123d, STL/STEP, 3D-діаграма спрямованості антени, **метод скінченних елементів**: поле і $Z_0$ мікросмужкової лінії, pandas + `curve_fit`, огляд інших інструментів | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Jupyter_workshop/blob/main/Тема_04_3D_проєктування_та_візуалізація.ipynb) |
 
 > [!TIP]
 > Інтерактивні елементи (повзунки, 3D-моделі, звук) працюють лише у запущеному зошиті: у Colab, Binder або локальному Jupyter. На сторінці GitHub показано збережені результати.
