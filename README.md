@@ -71,7 +71,7 @@ git clone https://github.com/vim4all/Jupyter_workshop.git
 cd Jupyter_workshop
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install jupyterlab -r requirements.txt
-sudo apt install ngspice libngspice0-dev       # Linux; у Windows: pyspice-post-installation --install-ngspice-dll
+sudo apt install ngspice libngspice0-dev libgl1   # Linux (libgl1 потрібна build123d); у Windows: pyspice-post-installation --install-ngspice-dll
 jupyter lab
 ```
 
