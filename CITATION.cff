@@ -10,6 +10,14 @@ authors:
     affiliation: "Chernihiv Polytechnic National University"
 version: v2.0.0
 date-released: "2026-11-28"
+doi: "10.5281/zenodo.25626040"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25626040"
+    description: "Zenodo, all versions (resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.25626043"
+    description: "Zenodo, version v2.0.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/vim4all/Jupyter_workshop"
 keywords:

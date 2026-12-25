@@ -8,6 +8,7 @@
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/vim4all/Jupyter_workshop/HEAD)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Jupyter_workshop)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626040.svg)](https://doi.org/10.5281/zenodo.25626040)
 [![Check notebooks](https://github.com/vim4all/Jupyter_workshop/actions/workflows/notebooks.yml/badge.svg)](https://github.com/vim4all/Jupyter_workshop/actions/workflows/notebooks.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
@@ -95,6 +96,35 @@ tools/check_notebooks.py    перевірка посилань і викона�
 - [Схемотехніка радіотехнічних пристроїв](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian)
 - [Електронні прилади та мікроелектроніка](https://github.com/vim4all/Lectures_Electronic_devices)
 - [MicroPython на ESP32](https://github.com/vim4all/Lectures_MicroPython_for_ESP32)
+
+## 📝 Як цитувати
+
+Матеріали заархівовано в [Zenodo](https://doi.org/10.5281/zenodo.25626040) з DOI, тож на них можна посилатися в статтях, методичних матеріалах і робочих програмах. DOI 10.5281/zenodo.25626040 завжди веде на найновішу версію.
+
+> Пахалюк Б. П. Використання онлайн-інструментів на базі Python : матеріали семінару-практикуму. Чернігів : НУ «Чернігівська політехніка», 2026. Zenodo. DOI: [10.5281/zenodo.25626040](https://doi.org/10.5281/zenodo.25626040)
+
+**In English:**
+
+> Pakhaliuk, B. (2026). *Використання онлайн-інструментів на базі Python / Online Python tools for teaching electronics and programming: Jupyter workshop (in Ukrainian)*. Zenodo. [https://doi.org/10.5281/zenodo.25626040](https://doi.org/10.5281/zenodo.25626040)
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{pakhaliuk2026workshop,
+  author    = {Pakhaliuk, Bohdan},
+  title     = {Використання онлайн-інструментів на базі Python / Online Python tools for teaching electronics and programming: Jupyter workshop (in Ukrainian)},
+  year      = {2026},
+  version   = {2.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25626040},
+  url       = {https://doi.org/10.5281/zenodo.25626040}
+}
+```
+
+</details>
+
+Те саме посилання GitHub показує в меню **Cite this repository** праворуч (файл [`CITATION.cff`](CITATION.cff)).
 
 ## 📄 Ліцензія
 
